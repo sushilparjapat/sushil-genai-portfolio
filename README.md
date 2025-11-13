@@ -1,25 +1,58 @@
-# 📦 Streamlit App Starter Kit 
-```
-⬆️ (Replace above with your app's name)
-```
+# 📦 Sushil Kumar — AI/ML Portfolio
 
-Description of the app ...
+Welcome to my personal **AI/ML Portfolio**, built with [Streamlit](https://streamlit.io/)!  
+This site showcases my **projects, blogs, and experiments** in **Generative AI, RAG systems, and Agentic AI architectures**.
 
-## Demo App
+---
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://app-starter-kit.streamlit.app/)
+## 🚀 Demo App
 
-## GitHub Codespaces
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sushil-genai-portfolio.streamlit.app/)
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/streamlit/app-starter-kit?quickstart=1)
+_(Click the badge above to view my live portfolio once deployed!)_
 
-## Section Heading
+---
 
-This is filler text, please replace this with text for this section.
+## 🧠 About This Portfolio
 
-## Further Reading
+This portfolio highlights my journey as a **GenAI Engineer** with experience in:
+- Building **Agentic AI Systems** using LangChain, LangGraph, and GPT models.
+- Implementing **RAG (Retrieval-Augmented Generation)** pipelines.
+- Developing **Object Detection** models (YOLOv8).
+- Creating **LLM-powered applications** with FastAPI, Chainlit, and Streamlit.
 
-This is filler text, please replace this with a explanatory text about further relevant resources for this repo
-- Resource 1
-- Resource 2
-- Resource 3
+---
+
+## 🧩 Project Sections
+
+| Section | Description |
+|----------|-------------|
+| **🏠 Home** | About me, education, and quick links |
+| **💼 Projects** | Detailed write-ups of my AI/ML and RAG systems |
+| **📝 Blogs** | My thoughts and learnings from AI research and practice |
+| **📫 Contact** | Links to my GitHub, LinkedIn, and email |
+
+---
+
+## 💡 Key Technologies Used
+
+- **Python 3.12+**
+- **Streamlit**
+- **LangChain / LangGraph**
+- **Hugging Face / OpenAI APIs**
+- **Docker** (for some backend experiments)
+- **YOLOv8, PyTorch, TensorFlow**
+
+---
+
+## 🧰 Setup Instructions
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/sushilparjapat/sushil-genai-portfolio.git
+   cd sushil-genai-portfolio
+2. **Create and activate a virtual environment**
+   install uv 
+   uv sync
+3. **Run the Streamlit app**
+    uv run streamlit app.py
